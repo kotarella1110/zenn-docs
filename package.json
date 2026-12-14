@@ -21,7 +21,7 @@
   },
   "homepage": "https://github.com/kotarella1110/zenn-docs#readme",
   "dependencies": {
-    "prettier": "^3.7.4",
-    "zenn-cli": "^0.2.10"
+    "prettier": "^3.10.3",
+    "zenn-cli": "^0.5.20"
   }
 }
